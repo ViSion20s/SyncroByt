@@ -1,6 +1,14 @@
+<div align="center">
+
+<img src="https://cdn.discordapp.com/attachments/1219848755986042891/1580881838291947591/9c5dc2a3-1d8b-4998-a404-86ecdf700d8f.png?ex=6b1d1671&is=6b1bc4f1&hm=1c65085c45f954ccf37f587f806614fa876c0cf52c42f5cf3623ff4607cac91c&" width="100%" alt="SyncroByt Banner" />
+
 # SyncroByt
 
 Real-time lyrics and live captions desktop overlay for Windows. SyncroByt extracts playback state and audio streams to render animated, album-adaptive typography seamlessly over your workspace or games.
+
+[![Website](https://img.shields.io/badge/WEBSITE-SyncroByt.com-1A0B2E?style=for-the-badge&labelColor=0D0914&color=FFFFFF)](https://SyncroByt.com)
+
+</div>
 
 ---
 
@@ -27,11 +35,13 @@ Real-time lyrics and live captions desktop overlay for Windows. SyncroByt extrac
 ## Getting Started
 
 ### System Requirements
+
 * **OS:** Windows 10 (version 1903 or later) or Windows 11
 * **Supported Players:** Spotify Desktop, Apple Music for Windows
 * **Display:** Borderless Windowed or Windowed mode recommended for full-screen game overlays
 
 ### Installation & Setup
+
 1. Download the latest installer package from [syncrobyt.com](https://syncrobyt.com).
 2. Run the setup executable and grant audio capture permissions when prompted (required for Live Captions).
 3. Launch **Spotify** or **Apple Music** and start playing a track—SyncroByt will automatically detect the session and display synced lyrics.
@@ -39,11 +49,7 @@ Real-time lyrics and live captions desktop overlay for Windows. SyncroByt extrac
 
 ---
 
-## Current Status: Beta Trial
-SyncroByt is currently in an active **2-week closed beta** for its initial cohort of 40 testers. Feedback on lyric timing accuracy, SkiaSharp frame pacing, and game-isolated STT latency can be submitted directly through the in-app tray menu.
-
----
-
 ## License & Contact
+
 © 2026 SyncroByt / AICE. All rights reserved.  
 Website: [syncrobyt.com](https://syncrobyt.com) · Support: `Aice.krd@gmail.com`
